@@ -12,7 +12,7 @@ jobs:
   php-ci:
     permissions:
       contents: read
-    uses: netresearch/.github/.github/workflows/php-ci.yml@main
+    uses: lufox-digital/.github/.github/workflows/php-ci.yml@main
     with:
       php-versions: '["8.1", "8.2", "8.3", "8.4", "8.5"]'
       run-phpstan: true
