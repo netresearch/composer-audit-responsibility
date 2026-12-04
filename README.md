@@ -1,6 +1,6 @@
 # Composer Audit Responsibility
 
-[![CI](https://github.com/netresearch/composer-audit-responsibility/actions/workflows/ci.yml/badge.svg)](https://github.com/netresearch/composer-audit-responsibility/actions/workflows/ci.yml)
+[![CI](https://github.com/lufox-digital/composer-audit-responsibility/actions/workflows/ci.yml/badge.svg)](https://github.com/lufox-digital/composer-audit-responsibility/actions/workflows/ci.yml)
 [![Latest Stable Version](https://poser.pugx.org/netresearch/composer-audit-responsibility/v)](https://packagist.org/packages/netresearch/composer-audit-responsibility)
 [![License](https://poser.pugx.org/netresearch/composer-audit-responsibility/license)](https://packagist.org/packages/netresearch/composer-audit-responsibility)
 
@@ -203,4 +203,4 @@ MIT License. See [LICENSE](LICENSE) for details.
 
 ## Contributing
 
-Contributions are welcome! Please open an issue or pull request on [GitHub](https://github.com/netresearch/composer-audit-responsibility).
+Contributions are welcome! Please open an issue or pull request on [GitHub](https://github.com/lufox-digital/composer-audit-responsibility).
